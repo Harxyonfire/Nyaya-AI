@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cyber-1",
+    "title": "Reporting cybercrime in India",
+    "act": "Official procedure guidance",
+    "section": "Not a statutory section",
+    "keywords": "online fraud cybercrime UPI payment fraud phishing report complaint 1930",
+    "text": "For cybercrime complaints, use the National Cyber Crime Reporting Portal. For urgent financial cyber fraud, contact helpline 1930 as quickly as possible and contact your bank. Preserve transaction IDs, messages, phone numbers, screenshots and complaint acknowledgements. Verify current steps on official resources.",
+    "source_url": "https://www.cybercrime.gov.in/"
+  },
+  {
+    "id": "consumer-1",
+    "title": "Consumer grievance assistance",
+    "act": "Official procedure guidance",
+    "section": "Not a statutory section",
+    "keywords": "consumer complaint defective product refund service deficiency seller grievance",
+    "text": "The National Consumer Helpline provides consumer grievance assistance. Keep invoices, payment proof, warranty information, correspondence and complaint records. Check the official portal for current complaint channels and procedures.",
+    "source_url": "https://consumerhelpline.gov.in/"
+  },
+  {
+    "id": "india-code-1",
+    "title": "Finding official Indian Central Acts",
+    "act": "India Code",
+    "section": "Not a statutory section",
+    "keywords": "find law act section central act amendment commencement official legal text",
+    "text": "India Code provides access to Central Acts and legal materials. Check the Act title, section, amendment history, commencement date and applicable version.",
+    "source_url": "https://www.indiacode.nic.in/"
+  },
+  {
+    "id": "legal-aid-1",
+    "title": "Legal services and legal aid",
+    "act": "Official legal services information",
+    "section": "Not a statutory section",
+    "keywords": "free lawyer legal aid legal services eligibility NALSA",
+    "text": "The National Legal Services Authority provides information about legal services and legal aid in India. Eligibility conditions apply. Consult the official NALSA website or relevant legal services authority for current procedures.",
+    "source_url": "https://nalsa.gov.in/"
+  }
+]
